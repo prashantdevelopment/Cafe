@@ -2,156 +2,184 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Café Aroma</title>
+  <title>Cafe Website</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Tailwind Config -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            coffee: '#6f4e37',
-            darkcoffee: '#3e2723'
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
   <style>
-    html {
-      scroll-behavior: smooth;
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .heading {
+      font-family: 'Playfair Display', serif;
     }
   </style>
 </head>
 
-<body class="bg-[#111] text-white font-sans">
+<body class="bg-[#f7f4ef] text-[#3b2a20]">
 
 <!-- ================= NAVBAR ================= -->
-<nav class="fixed top-0 left-0 w-full bg-black/70 backdrop-blur z-50">
+<header class="fixed top-0 left-0 w-full bg-[#faf7f2]/90 backdrop-blur z-50">
   <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-    <h1 class="text-2xl font-bold text-coffee">Café Aroma</h1>
-    <ul class="flex gap-6 text-sm">
-      <li><a href="#home" class="hover:text-coffee">Home</a></li>
-      <li><a href="#menu" class="hover:text-coffee">Menu</a></li>
-      <li><a href="#about" class="hover:text-coffee">About</a></li>
-      <li><a href="#contact" class="hover:text-coffee">Contact</a></li>
-    </ul>
-  </div>
-</nav>
+    <div class="flex items-center gap-2 font-semibold">
+      ☕ <span>The Café</span>
+    </div>
 
-<!-- ================= HERO SECTION ================= -->
-<section id="home" class="min-h-screen flex items-center justify-center bg-[url('https://images.unsplash.com/photo-1509042239860-f550ce710b93')] bg-cover bg-center relative">
-  <div class="absolute inset-0 bg-black/70"></div>
+    <nav class="hidden md:flex gap-8 text-sm">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-  <div class="relative text-center px-6">
-    <h2 class="text-4xl md:text-6xl font-bold mb-4">
-      Fresh <span id="typing" class="text-coffee"></span>
-    </h2>
-    <p class="max-w-xl mx-auto text-gray-300 mb-6">
-      Experience handcrafted coffee made with passion and perfection.
-    </p>
-    <a href="#menu" class="inline-block px-8 py-3 bg-coffee text-black font-semibold rounded hover:bg-white transition">
-      View Menu
+    <a href="#book" class="bg-[#6b4a34] text-white px-4 py-2 rounded-full text-sm">
+      Book a Table
     </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="h-screen bg-[url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb')] bg-cover bg-center flex items-center justify-center relative">
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative text-center text-white px-6">
+    <p class="mb-4 inline-block px-4 py-1 border rounded-full text-sm animate-fade">
+      Crafted with Love
+    </p>
+
+    <h1 class="heading text-5xl md:text-6xl font-semibold mb-6 animate-slide">
+      Where Every Sip <br /> Tells a Story
+    </h1>
+
+    <p class="max-w-xl mx-auto mb-8 text-white/90">
+      Discover the perfect blend of comfort, quality, and ambience.
+    </p>
+
+    <div class="flex gap-4 justify-center">
+      <a href="#menu" class="bg-[#6b4a34] px-6 py-3 rounded-full">View Menu</a>
+      <a href="#book" class="border px-6 py-3 rounded-full">Book a Table</a>
+    </div>
   </div>
 </section>
 
-<!-- ================= MENU SECTION ================= -->
-<section id="menu" class="py-20 px-6">
-  <div class="max-w-7xl mx-auto">
-    <h2 class="text-4xl font-bold text-center mb-12">Our Special Menu</h2>
+<!-- ================= ABOUT ================= -->
+<section id="about" class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
+  <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+       class="rounded-3xl shadow-lg" />
 
-    <div class="grid md:grid-cols-3 gap-8">
-      <!-- Card -->
-      <div class="menu-card bg-[#1c1c1c] rounded-xl p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl">
-        <h3 class="text-xl font-semibold mb-2 text-coffee">Espresso</h3>
-        <p class="text-gray-400 mb-4">Strong & bold coffee shot</p>
-        <span class="text-lg font-bold">₹120</span>
+  <div>
+    <h2 class="heading text-4xl mb-6">A Place to Belong</h2>
+    <p class="text-gray-700 leading-relaxed">
+      Our café is more than just coffee. It’s a calm space where time slows
+      down and every detail is crafted with intention.
+    </p>
+
+    <div class="flex gap-12 mt-10">
+      <div>
+        <h3 class="heading text-2xl">15+</h3>
+        <p class="text-sm">Coffee Origins</p>
       </div>
-
-      <div class="menu-card bg-[#1c1c1c] rounded-xl p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl">
-        <h3 class="text-xl font-semibold mb-2 text-coffee">Cappuccino</h3>
-        <p class="text-gray-400 mb-4">Creamy & smooth delight</p>
-        <span class="text-lg font-bold">₹180</span>
+      <div>
+        <h3 class="heading text-2xl">8K+</h3>
+        <p class="text-sm">Happy Guests</p>
       </div>
-
-      <div class="menu-card bg-[#1c1c1c] rounded-xl p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl">
-        <h3 class="text-xl font-semibold mb-2 text-coffee">Cold Brew</h3>
-        <p class="text-gray-400 mb-4">Refreshing iced coffee</p>
-        <span class="text-lg font-bold">₹200</span>
+      <div>
+        <h3 class="heading text-2xl">5★</h3>
+        <p class="text-sm">Rating</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= ABOUT SECTION ================= -->
-<section id="about" class="py-20 bg-[#0d0d0d] px-6">
-  <div class="max-w-5xl mx-auto text-center reveal">
-    <h2 class="text-4xl font-bold mb-6">About Our Café</h2>
-    <p class="text-gray-400 leading-relaxed">
-      Café Aroma is a premium coffee space where flavors meet comfort.
-      We use handpicked beans and expert brewing techniques to serve you the best coffee experience.
-    </p>
+<!-- ================= MENU ================= -->
+<section id="menu" class="bg-[#faf7f2] py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <p class="text-center uppercase tracking-widest text-sm mb-2">Our Offerings</p>
+    <h2 class="heading text-4xl text-center mb-12">The Menu</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Card -->
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="heading text-xl">Espresso</h3>
+        <p class="text-sm text-gray-600">Rich and bold single shot</p>
+        <p class="mt-2 font-semibold">₹149</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="heading text-xl">Cappuccino</h3>
+        <p class="text-sm text-gray-600">Steamed milk foam</p>
+        <p class="mt-2 font-semibold">₹199</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="heading text-xl">Latte</h3>
+        <p class="text-sm text-gray-600">Smooth & creamy</p>
+        <p class="mt-2 font-semibold">₹219</p>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="max-w-7xl mx-auto px-6 py-24">
+  <h2 class="heading text-4xl text-center mb-12">The Vibe</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <img class="rounded-2xl" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" />
+    <img class="rounded-2xl" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" />
+    <img class="rounded-2xl" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" />
+  </div>
+</section>
+
+<!-- ================= BOOK ================= -->
+<section id="book" class="bg-gradient-to-r from-[#5b3d2a] to-[#7a563c] py-24 text-white text-center">
+  <h2 class="heading text-4xl mb-6">Book Your Table</h2>
+  <p class="max-w-xl mx-auto mb-10">
+    Reserve your spot instantly via WhatsApp.
+  </p>
+
+  <a href="https://wa.me/919876543210?text=Hello,%20I%20want%20to%20book%20a%20table"
+     target="_blank"
+     class="bg-green-500 px-8 py-4 rounded-full inline-block font-medium">
+    Book via WhatsApp
+  </a>
+</section>
+
 <!-- ================= CONTACT ================= -->
-<section id="contact" class="py-20 px-6">
-  <div class="max-w-xl mx-auto text-center">
-    <h2 class="text-4xl font-bold mb-6">Visit Us</h2>
-    <p class="text-gray-400 mb-4">📍 Mumbai, India</p>
-    <p class="text-gray-400 mb-6">⏰ 9 AM – 11 PM</p>
-    <button class="px-8 py-3 bg-coffee text-black rounded font-semibold hover:bg-white transition">
-      Book a Table
-    </button>
+<section id="contact" class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16">
+  <div>
+    <h2 class="heading text-4xl mb-6">Visit Us</h2>
+    <p class="mb-6">123, MG Road, New Delhi</p>
+    <p class="mb-2">Mon–Fri: 7AM – 8PM</p>
+    <p>Sat–Sun: 8AM – 9PM</p>
+  </div>
+
+  <div class="bg-white rounded-3xl flex items-center justify-center shadow text-gray-500">
+    Map Coming Soon
   </div>
 </section>
 
 <!-- ================= FOOTER ================= -->
-<footer class="bg-black py-6 text-center text-gray-500 text-sm">
-  © 2026 Café Aroma. All rights reserved.
+<footer class="bg-[#5b3d2a] text-white text-center py-6">
+  © 2026 The Café. All rights reserved.
 </footer>
 
-<!-- ================= JS ================= -->
+<!-- ================= JS (TEXT ANIMATION) ================= -->
 <script>
-  /* Typing Animation */
-  const text = "Coffee Moments";
-  let index = 0;
-  const typingElement = document.getElementById("typing");
-
-  function typeEffect() {
-    if (index < text.length) {
-      typingElement.innerHTML += text.charAt(index);
-      index++;
-      setTimeout(typeEffect, 120);
-    }
-  }
-  typeEffect();
-
-  /* Scroll Reveal */
-  const reveals = document.querySelectorAll(".reveal");
-
-  function revealOnScroll() {
-    reveals.forEach(el => {
-      const windowHeight = window.innerHeight;
-      const elementTop = el.getBoundingClientRect().top;
-
-      if (elementTop < windowHeight - 100) {
-        el.classList.add("opacity-100", "translate-y-0");
-      }
-    });
-  }
-
-  reveals.forEach(el => {
-    el.classList.add("opacity-0", "translate-y-10", "transition", "duration-700");
+  document.querySelectorAll('.animate-slide').forEach(el => {
+    el.style.opacity = 0;
+    el.style.transform = 'translateY(20px)';
+    setTimeout(() => {
+      el.style.transition = 'all 1s ease';
+      el.style.opacity = 1;
+      el.style.transform = 'translateY(0)';
+    }, 300);
   });
-
-  window.addEventListener("scroll", revealOnScroll);
 </script>
 
 </body>
